@@ -1010,6 +1010,118 @@ a:hover {
   flex: none;
 }
 
+/* Las páginas de cada negocio y la calculadora, arriba del pie legal */
+.footer-negocios {
+  margin-bottom: 24px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--rule);
+}
+
+.footer .footer-negocios nav {
+  align-items: center;
+}
+
+.footer-titulo {
+  flex-basis: 100%;
+  margin: 0;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.footer nav a[aria-current="page"] {
+  color: var(--muted);
+  text-decoration: none;
+}
+
+/* ── Botón fijo para descargar, en el teléfono ────────────────────
+   Abajo, donde llega el pulgar. assets/cta-movil.js lo muestra cuando no
+   se ve otro botón de descarga y lo quita en iPhone y iPad, donde todavía
+   no está la app. Sin JavaScript se ve siempre. */
+
+.cta-movil {
+  display: none;
+}
+
+.cta-movil a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 52px;
+  padding: 0 20px;
+  border-radius: 999px;
+  background: var(--amber);
+  color: var(--on-amber);
+  font-family: var(--display);
+  font-weight: 750;
+  font-size: 1rem;
+  white-space: nowrap;
+  text-decoration: none;
+}
+
+.cta-movil a:hover {
+  background: #fbbf24;
+  color: var(--on-amber);
+}
+
+.cta-movil a:active {
+  transform: scale(0.98);
+}
+
+.cta-movil img {
+  width: 28px;
+  height: 28px;
+}
+
+@media (max-width: 720px) {
+  .cta-movil {
+    position: fixed;
+    inset: auto 0 0;
+    z-index: 20;
+    display: block;
+    padding: 10px 16px calc(10px + env(safe-area-inset-bottom, 0px));
+    background: var(--topbar-bg);
+    -webkit-backdrop-filter: blur(20px) saturate(180%);
+    backdrop-filter: blur(20px) saturate(180%);
+    box-shadow: 0 -1px 0 var(--hairline), 0 -10px 24px -18px rgba(14, 26, 20, 0.35);
+  }
+
+  .cta-movil[hidden] {
+    display: none;
+  }
+
+  /* Con JavaScript empieza escondida y sube cuando hace falta */
+  @media (scripting: enabled) {
+    .cta-movil:not(.is-visible) {
+      translate: 0 110%;
+      visibility: hidden;
+    }
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .cta-movil {
+      transition: translate 0.35s cubic-bezier(0.2, 0.8, 0.2, 1), visibility 0s linear 0s;
+    }
+
+    .cta-movil:not(.is-visible) {
+      transition: translate 0.35s cubic-bezier(0.2, 0.8, 0.2, 1), visibility 0s linear 0.35s;
+    }
+  }
+
+  /* El pie no queda tapado por la barra */
+  .footer:has(+ .cta-movil:not([hidden])) {
+    padding-bottom: 112px;
+  }
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  .cta-movil {
+    background: var(--paper);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+}
+
 /* ── Pantallas chicas ─────────────────────────────────────────── */
 
 @media (max-width: 900px) {

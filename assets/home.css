@@ -778,6 +778,52 @@
   font-size: 0.9375rem;
 }
 
+/* Las que tienen página propia (el país o el negocio) se tocan enteras */
+.shop-list li:has(> a) {
+  padding: 0;
+}
+
+.shop-list li > a {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  height: 100%;
+  padding: 20px 52px 20px 24px;
+  border-radius: inherit;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.shop-list li > a::after {
+  content: "›";
+  content: "›" / "";
+  position: absolute;
+  right: 22px;
+  top: 50%;
+  translate: 0 -50%;
+  font-family: var(--display);
+  font-size: 1.75rem;
+  line-height: 1;
+  color: var(--emerald);
+}
+
+.shop-list li > a:hover strong {
+  color: var(--emerald);
+}
+
+.shop-list li > a:active {
+  opacity: 0.7;
+}
+
+.shops-more {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin: 28px 0 0;
+}
+
 /* ── Preguntas frecuentes ─────────────────────────────────────── */
 
 .faq {
@@ -1526,12 +1572,12 @@
 /* Con JavaScript, el título del paso que estás leyendo pasa de gris a tinta.
    Se cambia el color y no la opacidad: el gris (--muted) sigue dando más de
    4,5:1 sobre el fondo, así todo el texto se lee */
-.story-js .story-step h2 {
+.story-js .story-step h3 {
   color: var(--muted);
   transition: color 0.4s ease;
 }
 
-.story-js .story-step.is-on h2 {
+.story-js .story-step.is-on h3 {
   color: var(--ink);
 }
 
@@ -1544,7 +1590,7 @@
   color: var(--emerald);
 }
 
-.story-step h2 {
+.story-step h3 {
   margin: 0 0 16px;
   font-family: var(--display);
   font-weight: 800;
@@ -1558,6 +1604,23 @@
   font-size: 1.25rem;
   line-height: 1.5;
   color: var(--muted);
+}
+
+.story-step p.story-link {
+  margin-top: 14px;
+  font-size: 1.0625rem;
+}
+
+.story-link a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.story-link a:hover {
+  text-decoration: underline;
 }
 
 /* La pantalla dentro de cada paso solo se usa en el teléfono */
@@ -1587,7 +1650,7 @@
   }
 
   /* En el teléfono no hay pantalla fija: todos los títulos en tinta */
-  .story-js .story-step h2 {
+  .story-js .story-step h3 {
     color: var(--ink);
   }
 

@@ -15,6 +15,18 @@
 - [Cómo usar Vueltito](https://vueltito.app/guia.html): guía en video paso a paso, con voz y subtítulos en español, también en YouTube (https://www.youtube.com/@vueltitoapp): 23 capítulos cortos, desde crear la cuenta hasta vender, fiar, cerrar la caja y la tarjeta de cliente fiel
 - [Sellitos](https://vueltito.app/sellitos.html): la tarjeta de cliente fiel de la tienda. Cada compra suma un sellito y, al completarla, el cliente gana el premio que elige la tienda; se manda por WhatsApp. Gratis, desde la versión 2.0.22
 - [Descargar en Google Play](https://play.google.com/store/apps/details?id=com.castrodeveloper.vento)
+
+## Para cada negocio
+
+- [Tiendas de barrio en Colombia](https://vueltito.app/tiendas-de-barrio-colombia): precios en pesos colombianos ($1.890), fiados con cupo y PIN, recargas con Cobrar un monto, cuadre de caja
+- [Almacenes y minimarkets en Chile](https://vueltito.app/almacenes-y-minimarkets-chile): precios en pesos chilenos, libreta de fiados, cuadre de caja, botillerías
+- [Tiendas de abarrotes en México](https://vueltito.app/tiendas-de-abarrotes-mexico): precios con centavos ($25.50), corte de caja, cuentas de lo fiado, funciona sin internet
+- [Bodegas y colmados](https://vueltito.app/bodegas-y-colmados): bodegas de Perú (soles) y Venezuela, colmados de República Dominicana (pesos dominicanos), el fiao anotado
+- [Alternativa gratis a otras apps de ventas y fiados](https://vueltito.app/alternativa-gratis-app-ventas-fiados): qué trae la versión gratis y una comparación con Treinta y Kyte según sus páginas de precios (revisadas el 2 de diciembre de 2026)
+- [Calculadora de precio de venta y ganancia](https://vueltito.app/calculadora-precios-y-ganancia): precio de venta a partir del costo y el porcentaje de ganancia, sobre el costo o sobre la venta, con redondeo a la moneda de cada país; funciona en el navegador, gratis
+
+## Más
+
 - [Política de privacidad](https://vueltito.app/privacy-policy.html)
 - [Términos de uso](https://vueltito.app/terminos.html)
 - [Eliminar tu cuenta](https://vueltito.app/eliminar-cuenta.html)

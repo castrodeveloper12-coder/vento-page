@@ -1,0 +1,374 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="text-scale" content="scale">
+  <title>Calculadora de precio de venta y ganancia | Vueltito</title>
+  <meta name="description" content="Pon lo que te costó y cuánto quieres ganar: te da el precio de venta redondeado y tu ganancia por unidad y por caja. Gratis, en pesos, soles o tu moneda.">
+  <link rel="canonical" href="https://vueltito.app/calculadora-precios-y-ganancia">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/icon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f2f5f3" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0d1411" media="(prefers-color-scheme: dark)">
+  <meta name="application-name" content="Vueltito">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Vueltito">
+  <meta property="og:locale" content="es_LA">
+  <meta property="og:url" content="https://vueltito.app/calculadora-precios-y-ganancia">
+  <meta property="og:title" content="Calculadora de precio de venta y ganancia, gratis">
+  <meta property="og:description" content="Escribe el costo y cuánto le quieres ganar. Te da el precio redondeado y tu ganancia por unidad y por caja.">
+  <meta property="og:image" content="https://vueltito.app/assets/og-vueltito.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Vueltito, la caja de tu negocio, junto a productos con su precio">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://vueltito.app/calculadora-precios-y-ganancia#pagina",
+        "url": "https://vueltito.app/calculadora-precios-y-ganancia",
+        "name": "Calculadora de precio de venta y ganancia",
+        "description": "Pon lo que te costó y cuánto quieres ganar: te da el precio de venta redondeado y tu ganancia por unidad y por caja. Gratis, en pesos, soles o tu moneda.",
+        "inLanguage": "es",
+        "isPartOf": { "@id": "https://vueltito.app/#sitio" },
+        "mainEntity": { "@id": "https://vueltito.app/calculadora-precios-y-ganancia#calculadora" },
+        "breadcrumb": { "@id": "https://vueltito.app/calculadora-precios-y-ganancia#ruta" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://vueltito.app/calculadora-precios-y-ganancia#ruta",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://vueltito.app/" },
+          { "@type": "ListItem", "position": 2, "name": "Calculadora de precio de venta y ganancia", "item": "https://vueltito.app/calculadora-precios-y-ganancia" }
+        ]
+      },
+      {
+        "@type": "WebApplication",
+        "@id": "https://vueltito.app/calculadora-precios-y-ganancia#calculadora",
+        "name": "Calculadora de precio de venta y ganancia",
+        "url": "https://vueltito.app/calculadora-precios-y-ganancia",
+        "description": "Calcula el precio de venta a partir del costo y el porcentaje de ganancia, sobre el costo o sobre el precio de venta, con redondeo a la moneda de cada país.",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Cualquiera, en el navegador",
+        "browserRequirements": "Requiere JavaScript",
+        "inLanguage": "es",
+        "isAccessibleForFree": true,
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "publisher": { "@id": "https://vueltito.app/#organizacion" }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://vueltito.app/calculadora-precios-y-ganancia#preguntas",
+        "mainEntity": [
+          { "@type": "Question", "name": "¿Cómo saco el precio de venta de un producto?", "acceptedAnswer": { "@type": "Answer", "text": "Multiplicas el costo por 1 más el porcentaje que le quieres ganar. Con 30%, es el costo por 1,30: si te costó $1.500, lo vendes a $1.950. La calculadora lo hace por ti y lo redondea a lo que se cobra en tu país." } },
+          { "@type": "Question", "name": "¿Cómo saco el porcentaje que le gano a algo que ya vendo?", "acceptedAnswer": { "@type": "Answer", "text": "Al precio le restas el costo y eso lo divides por el costo. Si te cuesta $1.500 y lo vendes a $2.000, haces (2.000 − 1.500) ÷ 1.500 = 0,333. Le ganas el 33,3% sobre el costo." } },
+          { "@type": "Question", "name": "¿Cuánto porcentaje se le gana a un producto?", "acceptedAnswer": { "@type": "Answer", "text": "Depende del producto y de tu barrio. Muchas tiendas le ganan menos a lo que más se vende, como la leche o el pan, y más a lo que se vende poco. Mira a cuánto lo venden cerca y prueba aquí qué precio te deja." } },
+          { "@type": "Question", "name": "¿La calculadora guarda mis datos?", "acceptedAnswer": { "@type": "Answer", "text": "No. La cuenta se hace en tu teléfono y no se manda a ningún lado. Los números quedan solo en la dirección de la página, para que puedas compartirla por WhatsApp." } },
+          { "@type": "Question", "name": "¿Cómo veo cuánto gano cada día?", "acceptedAnswer": { "@type": "Answer", "text": "Con Vueltito. Al cargar cada producto pones lo que te cuesta, y la app calcula tu ganancia con cada venta. Al cerrar la caja ves cuánto ganaste en el día: lo que vendiste, menos lo que te costó esa mercancía y los gastos. Es gratis en Google Play." } }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <link rel="preload" href="/assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/style.css">
+  <link rel="stylesheet" href="/assets/home.css">
+  <link rel="stylesheet" href="/assets/landing.css">
+</head>
+<body class="landing">
+  <a class="skip-link visually-hidden" href="#contenido">Saltar al contenido</a>
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" href="/" aria-label="Vueltito, inicio"><img class="brand-icon" src="/assets/icon.svg" width="40" height="40" alt="">Vueltito</a>
+      <nav aria-label="Principal">
+        <a href="#como-se-calcula">Cómo se calcula</a>
+        <a href="#por-pais">Por país</a>
+        <a href="#preguntas">Preguntas</a>
+        <a href="/guia.html">Guía de la app</a>
+        <a href="/calculadora-precios-y-ganancia" aria-current="page">Calculadora</a>
+      </nav>
+      <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.castrodeveloper.vento&amp;referrer=utm_source%3Dweb%26utm_medium%3Dseo%26utm_campaign%3Dcalculadora%26utm_content%3Dbarra"><img src="/assets/play-badge-432.webp" srcset="/assets/play-badge-216.webp 216w, /assets/play-badge-432.webp 432w, /assets/play-badge-646.webp 646w" sizes="(max-width: 640px) 132px, 150px" width="646" height="250" alt="Descargar en Google Play"></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="stage-hero calc-hero">
+      <div class="wrap">
+        <div class="calc-head">
+          <p class="lp-kicker">Gratis, para tu tienda</p>
+          <h1 id="contenido" tabindex="-1">Calculadora de precio de venta y ganancia</h1>
+          <p class="sub">Escribe lo que te costó y cuánto le quieres ganar. Te da el precio redondeado a lo que se cobra en tu país y lo que ganas por unidad y por caja.</p>
+        </div>
+
+        <div class="calc">
+          <form class="calc-form" id="calc" novalidate autocomplete="off" aria-label="Datos del producto">
+            <div class="calc-campo">
+              <label for="pais">Tu país y moneda</label>
+              <select id="pais" name="pais">
+                <option value="co" selected>Colombia (pesos)</option>
+                <option value="cl">Chile (pesos)</option>
+                <option value="mx">México (pesos)</option>
+                <option value="pe">Perú (soles)</option>
+                <option value="do">República Dominicana (pesos)</option>
+                <option value="otro0">Otro país, precios sin centavos</option>
+                <option value="otro2">Otro país, precios con centavos</option>
+              </select>
+            </div>
+
+            <div class="calc-campo">
+              <label for="costo">¿Cuánto te costó?</label>
+              <div class="calc-input"><span id="simbolo" aria-hidden="true">$</span><input id="costo" name="costo" type="text" inputmode="decimal" value="1.500" spellcheck="false"></div>
+            </div>
+
+            <fieldset class="calc-campo">
+              <legend>Ese costo es de</legend>
+              <div class="calc-seg">
+                <label><input type="radio" name="tipo" value="unidad" checked>Una unidad</label>
+                <label><input type="radio" name="tipo" value="caja">La caja completa</label>
+              </div>
+            </fieldset>
+
+            <div class="calc-dos">
+              <div class="calc-campo">
+                <label for="caja">Unidades por caja</label>
+                <div class="calc-input"><input id="caja" name="caja" type="text" inputmode="numeric" value="12" spellcheck="false" aria-describedby="caja-ayuda"></div>
+                <p class="calc-ayuda" id="caja-ayuda">Si lo compras suelto, pon 1.</p>
+              </div>
+              <div class="calc-campo">
+                <label for="ganancia">Le quieres ganar</label>
+                <div class="calc-input"><input id="ganancia" name="ganancia" type="text" inputmode="decimal" value="30" spellcheck="false"><span class="calc-sufijo" aria-hidden="true">%</span></div>
+              </div>
+            </div>
+
+            <fieldset class="calc-campo">
+              <legend>Ese porcentaje es</legend>
+              <div class="calc-seg">
+                <label><input type="radio" name="modo" value="costo" checked>Sobre lo que me costó</label>
+                <label><input type="radio" name="modo" value="venta">Sobre el precio de venta</label>
+              </div>
+              <p class="calc-ayuda">¿No sabes cuál? <a href="#sobre-costo-o-venta">Mira la diferencia</a>.</p>
+            </fieldset>
+
+            <label class="calc-check"><input type="checkbox" id="redondear" name="redondear" checked><span>Redondear hacia arriba a <span id="paso">$50</span></span></label>
+
+            <button class="btn-round" type="submit">Calcular</button>
+            <noscript><p class="calc-ayuda">Para que calcule, activa JavaScript. Más abajo tienes la fórmula para hacerlo a mano.</p></noscript>
+          </form>
+
+          <section class="calc-resultado" id="resultado" aria-labelledby="resultado-titulo">
+            <h2 id="resultado-titulo">Véndelo a</h2>
+            <p class="calc-precio" id="r-precio">$1.950</p>
+            <p class="calc-exacto" id="r-exacto" hidden></p>
+            <ul class="ledger">
+              <li><span class="label">Te cuesta cada una</span><span class="value" id="r-costo">$1.500</span></li>
+              <li id="f-gan-unidad"><span class="label">Ganas por unidad</span><span class="value" id="r-gan-unidad">$450</span></li>
+              <li id="f-venta-caja"><span class="label" id="r-venta-caja-texto">Vendes la caja de 12 en</span><span class="value" id="r-venta-caja">$23.400</span></li>
+              <li class="total" id="f-gan-caja"><span class="label" id="r-gan-caja-texto">Ganas por caja de 12</span><span class="value" id="r-gan-caja">$5.400</span></li>
+            </ul>
+            <p class="calc-nota" id="r-nota">Con ese precio ganas el 30% sobre lo que te costó, que es el 23,1% del precio de venta.</p>
+            <p class="calc-error" id="r-error" role="alert" hidden></p>
+            <p class="visually-hidden" id="r-anuncio" aria-live="polite"></p>
+            <div class="calc-acciones">
+              <a class="calc-wa" id="r-wa" href="https://wa.me/?text=Si%20me%20cuesta%20%241.500%20y%20le%20gano%20el%2030%25%20sobre%20el%20costo%2C%20lo%20vendo%20a%20%241.950.%20Gano%20%24450%20por%20unidad%20y%20%245.400%20por%20caja%20de%2012.%0ACalcula%20el%20tuyo%20aqu%C3%AD%3A%20https%3A%2F%2Fvueltito.app%2Fcalculadora-precios-y-ganancia%3Fpais%3Dco%26costo%3D1500%26tipo%3Dunidad%26caja%3D12%26ganancia%3D30%26modo%3Dcosto%26redondear%3D1" rel="noopener">Mandar por WhatsApp</a>
+            </div>
+          </section>
+        </div>
+
+        <aside class="calc-cta" data-cta-principal aria-labelledby="cta-titulo">
+          <h2 id="cta-titulo">¿Quieres que Vueltito calcule tu ganancia diaria automáticamente cada vez que vendes?</h2>
+          <a class="btn-round" href="https://play.google.com/store/apps/details?id=com.castrodeveloper.vento&amp;referrer=utm_source%3Dweb%26utm_medium%3Dseo%26utm_campaign%3Dcalculadora%26utm_content%3Dcta">Descárgala gratis en Google Play</a>
+        </aside>
+      </div>
+    </section>
+
+    <section class="lp-texto" id="como-se-calcula">
+      <div class="wrap">
+        <div class="prose lp-prosa">
+          <h2>Cómo se calcula el precio de venta</h2>
+          <p>Al costo le sumas el porcentaje que le quieres ganar:</p>
+          <p class="lp-formula">Precio = costo × (1 + ganancia ÷ 100)</p>
+          <p>Un paquete de galletas que te cuesta $1.500 en Colombia, con 30% de ganancia: $1.500 × 1,30 = $1.950. Ganas $450 por cada uno.</p>
+          <p>Si lo que sabes es el costo de la caja, primero lo divides por las unidades que trae. Una caja de 12 que te cuesta $18.000 sale a $1.500 cada una.</p>
+
+          <h2 id="sobre-costo-o-venta">Sobre el costo o sobre el precio de venta</h2>
+          <p>«Le gano el 30%» se puede decir de dos formas. Sobre el costo, le sumas el 30% a lo que pagaste, como arriba. Sobre el precio de venta, el 30% de lo que cobras tiene que quedarte de ganancia, y la cuenta cambia:</p>
+          <p class="lp-formula">Precio = costo ÷ (1 − margen ÷ 100)</p>
+          <p>Un refresco que te cuesta $20.00 en México, con 30% sobre la venta: $20.00 ÷ 0.70 = $28.57, que redondeado hacia arriba queda en $29.00. Con 30% sobre el costo lo venderías a $26.00.</p>
+          <p>Por eso el mismo porcentaje da precios distintos. Esta tabla muestra a cuánto equivale cada uno:</p>
+          <table class="data-table">
+            <caption class="visually-hidden">Ganancia sobre el costo y su equivalente sobre el precio de venta</caption>
+            <thead>
+              <tr><th scope="col">Sobre lo que te costó</th><th scope="col">Es esto del precio de venta</th></tr>
+            </thead>
+            <tbody>
+              <tr><td data-label="Sobre lo que te costó">10%</td><td data-label="Es esto del precio de venta">9,1%</td></tr>
+              <tr><td data-label="Sobre lo que te costó">20%</td><td data-label="Es esto del precio de venta">16,7%</td></tr>
+              <tr><td data-label="Sobre lo que te costó">25%</td><td data-label="Es esto del precio de venta">20%</td></tr>
+              <tr><td data-label="Sobre lo que te costó">30%</td><td data-label="Es esto del precio de venta">23,1%</td></tr>
+              <tr><td data-label="Sobre lo que te costó">40%</td><td data-label="Es esto del precio de venta">28,6%</td></tr>
+              <tr><td data-label="Sobre lo que te costó">50%</td><td data-label="Es esto del precio de venta">33,3%</td></tr>
+              <tr><td data-label="Sobre lo que te costó">100%</td><td data-label="Es esto del precio de venta">50%</td></tr>
+            </tbody>
+          </table>
+
+          <h2>Por qué redondear hacia arriba</h2>
+          <p>Un precio como $1.937 complica el vuelto. La calculadora lo sube al siguiente precio que se puede cobrar en cada país, y así la ganancia no baja: $50 en Colombia, $10 en Chile, 50 centavos en México, 10 céntimos en Perú y 5 pesos en República Dominicana. Si prefieres el precio exacto, quita el visto de Redondear.</p>
+
+          <h2 id="por-pais">Ejemplos con 30% de ganancia</h2>
+          <p>Sobre lo que te costó, con el precio redondeado hacia arriba:</p>
+          <table class="data-table">
+            <caption class="visually-hidden">Precio de venta y ganancia con 30% sobre el costo, por país</caption>
+            <thead>
+              <tr><th scope="col">País</th><th scope="col">Te cuesta</th><th scope="col">Lo vendes a</th><th scope="col">Ganas</th></tr>
+            </thead>
+            <tbody>
+              <tr><td data-label="País">Colombia</td><td data-label="Te cuesta">$1.500</td><td data-label="Lo vendes a">$1.950</td><td data-label="Ganas">$450</td></tr>
+              <tr><td data-label="País">Chile</td><td data-label="Te cuesta">$890</td><td data-label="Lo vendes a">$1.160</td><td data-label="Ganas">$270</td></tr>
+              <tr><td data-label="País">México</td><td data-label="Te cuesta">$20.00</td><td data-label="Lo vendes a">$26.00</td><td data-label="Ganas">$6.00</td></tr>
+              <tr><td data-label="País">Perú</td><td data-label="Te cuesta">S/ 2.50</td><td data-label="Lo vendes a">S/ 3.30</td><td data-label="Ganas">S/ 0.80</td></tr>
+              <tr><td data-label="País">República Dominicana</td><td data-label="Te cuesta">RD$40.00</td><td data-label="Lo vendes a">RD$55.00</td><td data-label="Ganas">RD$15.00</td></tr>
+            </tbody>
+          </table>
+
+          <h2>Lo que esta cuenta no incluye</h2>
+          <p>El precio que sale aquí cubre lo que te costó el producto. El arriendo, la luz, el transporte y lo que se vence salen de esa ganancia. Vueltito anota tus gastos y gastos fijos, y al cerrar la caja te dice cuánto ganaste en el día, ya descontados.</p>
+          <p>Tampoco suma impuestos. Si en tu país el precio al público debe incluirlos, revisa cómo se calculan antes de ponerle el precio.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="guide" id="videos">
+      <div class="wrap">
+        <h2>Que la app lo haga sola.</h2>
+        <p class="sub">Pones lo que te cuesta cada producto una vez, y Vueltito calcula tu ganancia con cada venta.</p>
+        <div class="guide-grid three">
+          <a class="guide-card guide-link" href="/guia.html#cap-03">
+            <span class="guide-play">
+              <picture><source type="image/avif" srcset="/assets/videos/guia/03-producto-por-unidad-640.avif 640w, /assets/videos/guia/03-producto-por-unidad.avif 1280w" sizes="(max-width: 720px) calc(100vw - 52px), (max-width: 900px) calc(50vw - 62px), 364px"><source type="image/webp" srcset="/assets/videos/guia/03-producto-por-unidad-640.webp 640w, /assets/videos/guia/03-producto-por-unidad.webp 1280w" sizes="(max-width: 720px) calc(100vw - 52px), (max-width: 900px) calc(50vw - 62px), 364px"><img src="/assets/videos/guia/03-producto-por-unidad.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async"></picture>
+              <span class="guide-play-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg></span>
+            </span>
+            <span class="guide-copy">
+              <span class="guide-meta">Capítulo 03 · 1:05</span>
+              <span class="guide-title">Carga un producto que vendes por unidad</span>
+              <span class="guide-text">Con lo que te cuesta, la app calcula tu ganancia.</span>
+            </span>
+          </a>
+          <a class="guide-card guide-link" href="/guia.html#cap-12">
+            <span class="guide-play">
+              <picture><source type="image/avif" srcset="/assets/videos/guia/12-cierra-la-caja-640.avif 640w, /assets/videos/guia/12-cierra-la-caja.avif 1280w" sizes="(max-width: 720px) calc(100vw - 52px), (max-width: 900px) calc(50vw - 62px), 364px"><source type="image/webp" srcset="/assets/videos/guia/12-cierra-la-caja-640.webp 640w, /assets/videos/guia/12-cierra-la-caja.webp 1280w" sizes="(max-width: 720px) calc(100vw - 52px), (max-width: 900px) calc(50vw - 62px), 364px"><img src="/assets/videos/guia/12-cierra-la-caja.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async"></picture>
+              <span class="guide-play-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg></span>
+            </span>
+            <span class="guide-copy">
+              <span class="guide-meta">Capítulo 12 · 0:59</span>
+              <span class="guide-title">Cierra y cuadra la caja</span>
+              <span class="guide-text">Si cuadra, sobra o falta, y cuánto ganaste en el día.</span>
+            </span>
+          </a>
+          <a class="guide-card guide-link" href="/guia.html#cap-13">
+            <span class="guide-play">
+              <picture><source type="image/avif" srcset="/assets/videos/guia/13-reportes-640.avif 640w, /assets/videos/guia/13-reportes.avif 1280w" sizes="(max-width: 720px) calc(100vw - 52px), (max-width: 900px) calc(50vw - 62px), 364px"><source type="image/webp" srcset="/assets/videos/guia/13-reportes-640.webp 640w, /assets/videos/guia/13-reportes.webp 1280w" sizes="(max-width: 720px) calc(100vw - 52px), (max-width: 900px) calc(50vw - 62px), 364px"><img src="/assets/videos/guia/13-reportes.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async"></picture>
+              <span class="guide-play-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg></span>
+            </span>
+            <span class="guide-copy">
+              <span class="guide-meta">Capítulo 13 · 0:23</span>
+              <span class="guide-title">Mira cómo te va: reportes</span>
+              <span class="guide-text">Cuánto vendiste y cuánto ganaste hoy, esta semana o este mes.</span>
+            </span>
+          </a>
+        </div>
+        <p class="guide-all"><a class="pill" href="/guia.html">Ver la guía completa</a></p>
+      </div>
+    </section>
+
+    <section class="faq" id="preguntas">
+      <div class="wrap">
+        <h2>Preguntas frecuentes</h2>
+        <div class="faq-list">
+          <details>
+            <summary>¿Cómo saco el precio de venta de un producto?</summary>
+            <p>Multiplicas el costo por 1 más el porcentaje que le quieres ganar. Con 30%, es el costo por 1,30: si te costó $1.500, lo vendes a $1.950. La calculadora lo hace por ti y lo redondea a lo que se cobra en tu país.</p>
+          </details>
+          <details>
+            <summary>¿Cómo saco el porcentaje que le gano a algo que ya vendo?</summary>
+            <p>Al precio le restas el costo y eso lo divides por el costo. Si te cuesta $1.500 y lo vendes a $2.000, haces (2.000 − 1.500) ÷ 1.500 = 0,333. Le ganas el 33,3% sobre el costo.</p>
+          </details>
+          <details>
+            <summary>¿Cuánto porcentaje se le gana a un producto?</summary>
+            <p>Depende del producto y de tu barrio. Muchas tiendas le ganan menos a lo que más se vende, como la leche o el pan, y más a lo que se vende poco. Mira a cuánto lo venden cerca y prueba aquí qué precio te deja.</p>
+          </details>
+          <details>
+            <summary>¿La calculadora guarda mis datos?</summary>
+            <p>No. La cuenta se hace en tu teléfono y no se manda a ningún lado. Los números quedan solo en la dirección de la página, para que puedas compartirla por WhatsApp.</p>
+          </details>
+          <details>
+            <summary>¿Cómo veo cuánto gano cada día?</summary>
+            <p>Con Vueltito. Al cargar cada producto pones lo que te cuesta, y la app calcula tu ganancia con cada venta. Al cerrar la caja ves cuánto ganaste en el día: lo que vendiste, menos lo que te costó esa mercancía y los gastos. Es gratis en Google Play.</p>
+          </details>
+        </div>
+        <p class="faq-more">¿Otra duda? Escríbenos a <a href="mailto:soporte@vueltito.app">soporte@vueltito.app</a>.</p>
+      </div>
+    </section>
+
+    <section class="shops" id="mas">
+      <div class="wrap">
+        <h2>Más para tu negocio.</h2>
+        <ul class="shop-list">
+          <li><a href="/tiendas-de-barrio-colombia"><strong>Tiendas de barrio</strong><span>Colombia</span></a></li>
+          <li><a href="/almacenes-y-minimarkets-chile"><strong>Almacenes y minimarkets</strong><span>Chile</span></a></li>
+          <li><a href="/tiendas-de-abarrotes-mexico"><strong>Tiendas de abarrotes</strong><span>México</span></a></li>
+          <li><a href="/bodegas-y-colmados"><strong>Bodegas y colmados</strong><span>Perú, Venezuela y República Dominicana</span></a></li>
+          <li><a href="/alternativa-gratis-app-ventas-fiados"><strong>Alternativa gratis</strong><span>Cómo se compara con otras apps</span></a></li>
+          <li><a href="/guia.html"><strong>Guía en video</strong><span>23 capítulos cortos</span></a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-negocios">
+      <nav aria-label="Para tu negocio">
+        <p class="footer-titulo">Para tu negocio</p>
+        <a href="/tiendas-de-barrio-colombia">Tiendas de barrio en Colombia</a>
+        <a href="/almacenes-y-minimarkets-chile">Almacenes y minimarkets en Chile</a>
+        <a href="/tiendas-de-abarrotes-mexico">Abarrotes en México</a>
+        <a href="/bodegas-y-colmados">Bodegas y colmados</a>
+        <a href="/alternativa-gratis-app-ventas-fiados">Alternativa gratis a otras apps</a>
+        <a href="/calculadora-precios-y-ganancia" aria-current="page">Calculadora de precios y ganancia</a>
+      </nav>
+    </div>
+    <div class="wrap">
+      <span>© 2026 Vueltito, antes Vento. Hecha por CastroDeveloper.</span>
+      <nav aria-label="Legal">
+        <a href="/privacy-policy.html">Privacidad</a>
+        <a href="/terminos.html">Términos</a>
+        <a href="/eliminar-cuenta.html">Eliminar cuenta</a>
+        <a href="mailto:soporte@vueltito.app">Contacto</a>
+      </nav>
+      <nav class="social" aria-label="Redes sociales">
+        <a href="https://www.instagram.com/vueltitoapp" rel="noopener" aria-label="Vueltito en Instagram"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>Instagram</a>
+        <a href="https://www.tiktok.com/@vueltitoapp" rel="noopener" aria-label="Vueltito en TikTok"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="currentColor"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>TikTok</a>
+        <a class="yt" href="https://www.youtube.com/@vueltitoapp" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="currentColor"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.2 3.6-6.2 3.6z"/></svg>Ver en YouTube</a>
+      </nav>
+    </div>
+  </footer>
+  <div class="cta-movil">
+    <a href="https://play.google.com/store/apps/details?id=com.castrodeveloper.vento&amp;referrer=utm_source%3Dweb%26utm_medium%3Dseo%26utm_campaign%3Dcalculadora%26utm_content%3Dfijo-movil"><img src="/assets/icon.svg" width="28" height="28" alt="">Descargar gratis en Google Play</a>
+  </div>
+  <script src="/assets/motion.js" defer></script>
+  <script src="/assets/cta-movil.js" defer></script>
+  <script src="/assets/calculadora.js" defer></script>
+</body>
+</html>
