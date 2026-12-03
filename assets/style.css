@@ -1033,6 +1033,20 @@ a:hover {
   text-decoration: none;
 }
 
+/* En el teléfono, una página por renglón: se lee como lista */
+@media (max-width: 720px) {
+  .footer .footer-negocios nav {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+  }
+
+  .footer-titulo {
+    flex-basis: auto;
+    margin-bottom: 4px;
+  }
+}
+
 /* ── Botón fijo para descargar, en el teléfono ────────────────────
    Abajo, donde llega el pulgar. assets/cta-movil.js lo muestra cuando no
    se ve otro botón de descarga y lo quita en iPhone y iPad, donde todavía
