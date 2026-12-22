@@ -300,6 +300,16 @@
   font-weight: 700;
 }
 
+/* Aviso bajo los pasos: lo que cambió después de grabar el video */
+.gp-nota {
+  margin: 20px 0 0;
+  padding: 14px 16px;
+  border-inline-start: 4px solid currentColor;
+  border-radius: 8px;
+  background: color-mix(in srgb, currentColor 7%, transparent);
+  line-height: 1.5;
+}
+
 .gp-pager {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
