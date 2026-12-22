@@ -44,7 +44,7 @@
     <div class="doc-head">
       <div class="wrap">
         <h1 class="display" id="contenido" tabindex="-1">Política de privacidad</h1>
-        <p>Qué datos usa Vueltito (antes Vento), para qué, dónde quedan guardados y cómo borrarlos. Última actualización: 21 de diciembre de 2026.</p>
+        <p>Qué datos usa Vueltito (antes Vento), para qué, dónde quedan guardados y cómo borrarlos. Última actualización: 22 de diciembre de 2026.</p>
       </div>
     </div>
 
@@ -69,7 +69,7 @@
         <section class="summary" aria-labelledby="resumen">
           <h2 id="resumen" class="display">En pocas palabras</h2>
           <ul class="ledger">
-            <li><span class="label">Tus ventas, productos y clientes</span><span class="value">Se guardan en tu teléfono</span></li>
+            <li><span class="label">Tus ventas, productos y clientes</span><span class="value">Se guardan en tu teléfono, y en la nube si conectas varios</span></li>
             <li><span class="label">Respaldo en la nube</span><span class="value">Se cifra antes de salir del teléfono</span></li>
             <li><span class="label">Anuncios de la versión gratis</span><span class="value">Los muestra Google AdMob</span></li>
             <li><span class="label">Vender tus datos</span><span class="value">Nunca</span></li>
@@ -79,7 +79,7 @@
 
         <h2 id="quienes">1. Quiénes somos</h2>
         <p>Vueltito, que antes se llamaba Vento, es una app para registrar ventas, inventario, fiados, gastos y la caja de un negocio. La desarrolla CastroDeveloper, responsable de los datos de las cuentas que se crean en la app.</p>
-        <p>Los datos de tus clientes y proveedores (nombres, teléfonos, lo que te deben) los anotas tú para administrar tu negocio. Nosotros solo los guardamos y respaldamos por ti, cifrados en el respaldo, y no los usamos para nada más.</p>
+        <p>Los datos de tus clientes y proveedores (nombres, teléfonos, lo que te deben) los anotas tú para administrar tu negocio. Nosotros solo los guardamos y respaldamos por ti, y no los usamos para nada más.</p>
         <p>Si usas la tarjeta de cliente fiel (Sellitos), antes de darle la tarjeta a un cliente la app te pide confirmar que le preguntaste y aceptó, y guarda esa fecha. Si un cliente te pide salir, le quitas la tarjeta y se borran sus sellitos.</p>
 
         <h2 id="datos">2. Qué datos usamos</h2>
@@ -96,12 +96,17 @@
             <tr>
               <td data-label="Dato">Datos del negocio: productos, precios, ventas, gastos, caja, clientes y proveedores; la foto o el logo de tu tienda si pones uno, y tus datos para recibir transferencias si los escribes</td>
               <td data-label="Para qué">Que la app funcione</td>
-              <td data-label="Dónde se guarda">En tu teléfono. Una copia cifrada en la nube si el respaldo está activo</td>
+              <td data-label="Dónde se guarda">En tu teléfono. Una copia cifrada en la nube si el respaldo está activo. Si activas tu tienda en varios teléfonos, también en la nube, sin ese cifrado propio: mira esa fila</td>
             </tr>
             <tr>
               <td data-label="Dato">Tarjeta de cliente fiel (Sellitos), si la usas: qué clientes tienen tarjeta, la fecha en que anotaste que aceptaron, y sus sellitos y premios</td>
               <td data-label="Para qué">Premiar a tus clientes que vuelven y mandarles su tarjeta</td>
-              <td data-label="Dónde se guarda">En tu teléfono. Una copia cifrada en la nube si el respaldo está activo. La imagen de la tarjeta la mandas tú, por WhatsApp o la app que elijas</td>
+              <td data-label="Dónde se guarda">En tu teléfono. Una copia cifrada en la nube si el respaldo está activo. La imagen de la tarjeta la mandas tú, por WhatsApp o la app que elijas. Si activas tu tienda en varios teléfonos, también en la nube, sin ese cifrado propio: mira esa fila</td>
+            </tr>
+            <tr>
+              <td data-label="Dato">Tu tienda en varios teléfonos (Premium), solo si la activas: los datos del negocio (ventas, gastos, caja, compras, proveedores, clientes, fiados y pendientes), la tarjeta de cliente fiel, el logo y las fotos, y desde qué cuenta y teléfono se hizo cada registro. También, de cada teléfono que conectes, su nombre, si es Android, iPhone o web, un número al azar que lo identifica y cuándo se usó por última vez</td>
+              <td data-label="Para qué">Que todos tus teléfonos vean lo mismo al momento, y contar cuántos permite tu plan</td>
+              <td data-label="Dónde se guarda">En cada teléfono conectado y en Firebase, de Google. Esta copia no lleva el cifrado propio del respaldo: lee «Respaldos y seguridad»</td>
             </tr>
             <tr>
               <td data-label="Dato">Fotos de tus productos y de los recibos de tus gastos</td>
@@ -145,7 +150,7 @@
         <ul>
           <li><strong>Cámara:</strong> solo cuando tomas la foto de un producto, de tu tienda o del recibo de un gasto, o escaneas un código de barras. No grabamos audio ni video.</li>
           <li><strong>Huella o rostro:</strong> solo si activas el desbloqueo biométrico. Lo maneja Android: tu huella o tu rostro nunca llegan a la app ni salen del teléfono.</li>
-          <li><strong>Internet:</strong> para iniciar sesión, hacer respaldos, mostrar anuncios y, si la usas, la facturación electrónica. Vender, anotar fiados y cerrar la caja funcionan sin conexión.</li>
+          <li><strong>Internet:</strong> para iniciar sesión, hacer respaldos, mostrar anuncios y, si la usas, la facturación electrónica. Vender, anotar fiados y cerrar la caja funcionan sin conexión, salvo que tengas tu tienda conectada en 2 o más teléfonos.</li>
           <li><strong>Notificaciones:</strong> solo si activas el aviso de lo que se acaba. Una vez al día, a la hora que elijas, el teléfono te muestra qué productos están agotados o por agotarse. El aviso se arma en tu teléfono y no manda nada a internet.</li>
         </ul>
 
@@ -153,10 +158,11 @@
         <p>El respaldo automático en la nube viene activado para que no pierdas tu información si se pierde o se daña el teléfono. Puedes apagarlo en Configuración, en la sección de respaldos.</p>
         <ul>
           <li>Antes de subirlo, la app <strong>cifra el respaldo en tu teléfono</strong> con AES-256-GCM y una llave aleatoria propia de tu cuenta.</li>
-          <li><strong>Los datos de tus clientes van cifrados en el respaldo:</strong> sus nombres, teléfonos, lo que te deben, sus compras y su tarjeta de cliente fiel van dentro del mismo archivo cifrado. En la nube nadie los ve sin la llave. En tu teléfono quedan en el espacio privado de la app, que Android no deja leer a otras apps.</li>
+          <li><strong>Los datos de tus clientes van cifrados en el respaldo:</strong> sus nombres, teléfonos, lo que te deben, sus compras y su tarjeta de cliente fiel van dentro del mismo archivo cifrado. Ese archivo no se puede leer sin la llave. En tu teléfono quedan en el espacio privado de la app, que Android no deja leer a otras apps.</li>
           <li>La llave se guarda en el almacenamiento seguro de tu teléfono y en tu cuenta de Vueltito, para que puedas restaurar en otro teléfono. El archivo y la llave quedan en servicios distintos: quien consiga solo el archivo no puede leerlo.</li>
           <li>Como la llave está en tu cuenta, el cifrado no impide que quien administra el servicio pueda abrir un respaldo. No lo hacemos: solo entraríamos a tus datos si tú nos lo pides para ayudarte, o si una ley o una orden judicial nos obliga.</li>
-          <li>Las reglas de acceso de la nube solo permiten que tu cuenta lea tus respaldos y tus fotos.</li>
+          <li><strong>Tu tienda en varios teléfonos es distinta del respaldo.</strong> Si la activas, tus ventas, productos, fiados y clientes quedan también en la nube para que tus teléfonos los lean al momento. Viajan cifrados y Google los guarda cifrados en sus servidores, pero sin la llave propia de tu cuenta que protege el respaldo. Quien administra el servicio podría verlos. No lo hacemos, salvo en los mismos casos de arriba: si tú nos lo pides para ayudarte, o si una ley o una orden judicial nos obliga.</li>
+          <li>Las reglas de acceso de la nube solo permiten que tu cuenta lea tus respaldos, tus fotos y tu tienda.</li>
           <li>La nube solo atiende a la app original instalada desde Google Play: la app lo demuestra con Play Integrity, de Google. Esa comprobación no envía datos de tu negocio.</li>
           <li>Todo viaja cifrado entre el teléfono y la nube (HTTPS).</li>
           <li>El PIN de la app protege el acceso en tu teléfono. No se sube a la nube ni va dentro de los respaldos.</li>
@@ -167,7 +173,7 @@
         <p>No vendemos ni alquilamos tus datos. Solo pasan por estos servicios, que los usan para prestar el servicio y no para fines propios ajenos a la app:</p>
         <ul>
           <li><strong>Google:</strong> Firebase (cuenta, base de datos, almacenamiento y la comprobación de Premium), Crashlytics (reportes de fallos), AdMob (anuncios), Google Play (pagos de Premium) y Play Integrity (comprobar que la app es la original). Puedes leer cómo usa Google estos datos en <a href="https://policies.google.com/technologies/partner-sites?hl=es" rel="noopener">policies.google.com</a>.</li>
-          <li><strong>Resend:</strong> envía los correos de tu cuenta (crear una contraseña nueva, confirmar tu correo y, si tu tienda está en Chile, la copia de los Términos que aceptaste). Recibe solo tu dirección de correo y el mensaje.</li>
+          <li><strong>Resend:</strong> envía los correos de tu cuenta (crear una contraseña nueva, confirmar tu correo y, si tu tienda está en Chile, la copia de los Términos que aceptaste) y, si tu Premium terminó, el aviso de que se va a borrar la copia de tu tienda, con su nombre. Recibe solo tu dirección de correo y el mensaje.</li>
           <li><strong>Factus:</strong> solo si emites facturas electrónicas en Colombia.</li>
           <li><strong>Autoridades:</strong> cuando una ley o una orden judicial nos obligue.</li>
         </ul>
@@ -179,6 +185,7 @@
         <h2 id="plazos">7. Cuánto tiempo los guardamos</h2>
         <ul>
           <li><strong>Tu cuenta, tus respaldos y tus fotos en la nube:</strong> mientras tengas la cuenta. Si la eliminas, los borramos en un máximo de 30 días. De los respaldos se guardan los 5 más recientes.</li>
+          <li><strong>La copia de tu tienda en varios teléfonos:</strong> mientras tengas Premium o hasta que elimines tu cuenta. Si tu Premium termina, la guardamos 90 días por si vuelves; te avisamos por correo unos 30 días antes y después se borra. En tus teléfonos no se borra nada.</li>
           <li><strong>Respaldos hechos con versiones anteriores al 3 de noviembre de 2026:</strong> usaban un formato antiguo. La app deja de restaurarlos el 1 de marzo de 2027 y ese día los borramos de la nube. Si abres la app antes, se hace un respaldo nuevo cifrado.</li>
           <li><strong>Los datos en tu teléfono:</strong> hasta que desinstales la app o uses la opción de borrar los datos del teléfono.</li>
           <li><strong>La estadística de uso anónima y los pasos de una tienda nueva:</strong> 13 meses; después se borran solos. Como no están ligados a tu cuenta, no son parte de lo que se borra al eliminarla.</li>
