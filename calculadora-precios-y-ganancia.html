@@ -6,8 +6,8 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="text-scale" content="scale">
-  <title>Calculadora de precio de venta y ganancia | Vueltito</title>
-  <meta name="description" content="Pon lo que te costó y cuánto quieres ganar: te da el precio de venta redondeado y tu ganancia por unidad y por caja. Gratis, en pesos, soles o tu moneda.">
+  <title>Calculadora de precio de venta y ganancia, gratis</title>
+  <meta name="description" content="Escribe cuánto te costó y qué porcentaje quieres ganar: te dice a cuánto venderlo y cuánto ganas por unidad y por caja. Gratis y sin registro.">
   <link rel="canonical" href="https://vueltito.app/calculadora-precios-y-ganancia">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
@@ -39,7 +39,7 @@
         "@id": "https://vueltito.app/calculadora-precios-y-ganancia#pagina",
         "url": "https://vueltito.app/calculadora-precios-y-ganancia",
         "name": "Calculadora de precio de venta y ganancia",
-        "description": "Pon lo que te costó y cuánto quieres ganar: te da el precio de venta redondeado y tu ganancia por unidad y por caja. Gratis, en pesos, soles o tu moneda.",
+        "description": "Escribe cuánto te costó y qué porcentaje quieres ganar: te dice a cuánto venderlo y cuánto ganas por unidad y por caja. Gratis y sin registro.",
         "inLanguage": "es",
         "isPartOf": { "@id": "https://vueltito.app/#sitio" },
         "mainEntity": { "@id": "https://vueltito.app/calculadora-precios-y-ganancia#calculadora" },
@@ -64,7 +64,6 @@
         "browserRequirements": "Requiere JavaScript",
         "inLanguage": "es",
         "isAccessibleForFree": true,
-        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
         "publisher": { "@id": "https://vueltito.app/#organizacion" }
       },
       {
@@ -168,7 +167,7 @@
             <noscript><p class="calc-ayuda">Para que calcule, activa JavaScript. Más abajo tienes la fórmula para hacerlo a mano.</p></noscript>
           </form>
 
-          <section class="calc-resultado" id="resultado" aria-labelledby="resultado-titulo">
+          <section class="calc-resultado" id="resultado" aria-labelledby="resultado-titulo" data-nosnippet>
             <h2 id="resultado-titulo">Véndelo a</h2>
             <p class="calc-precio" id="r-precio">$1.950</p>
             <p class="calc-exacto" id="r-exacto" hidden></p>
