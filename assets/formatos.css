@@ -1,0 +1,118 @@
+/* Páginas de formatos para descargar (cierre de caja). Usan la portada, las dos
+   tarjetas y el texto de la calculadora (landing.css): aquí va solo lo propio. */
+
+/* Los botones de descarga, sobre la tarjeta verde oscura */
+.fmt-descargas {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.fmt-descargas a {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: 2px 14px;
+  min-height: 72px;
+  padding: 12px 18px;
+  border-radius: 18px;
+  background: var(--price-tag);
+  color: var(--on-amber);
+  text-decoration: none;
+}
+
+.fmt-descargas a:hover {
+  background: var(--highlight);
+  color: var(--on-amber);
+}
+
+.fmt-descargas a:active {
+  transform: scale(0.98);
+}
+
+.fmt-descargas svg {
+  grid-row: 1 / span 2;
+}
+
+.fmt-descargas strong {
+  align-self: end;
+  font-family: var(--display);
+  font-weight: 800;
+  font-size: 1.1875rem;
+  line-height: 1.2;
+}
+
+.fmt-descargas span {
+  grid-column: 2;
+  align-self: start;
+  font-size: 0.9375rem;
+  line-height: 1.35;
+}
+
+/* El PDF es la otra opción: mismo botón, con borde */
+.fmt-descargas .is-segundo {
+  border: 1.5px solid rgba(255, 255, 255, 0.55);
+  background: transparent;
+  color: var(--white);
+}
+
+.fmt-descargas .is-segundo:hover {
+  border-color: var(--white);
+  background: transparent;
+  color: var(--white);
+}
+
+.calc-nota a,
+.calc-nota a:hover {
+  color: var(--white);
+}
+
+/* El ejemplo de la derecha */
+.fmt-ejemplo h2 {
+  margin: 0;
+  font-family: var(--display);
+  font-weight: 800;
+  font-size: 1.375rem;
+  letter-spacing: -0.015em;
+}
+
+.fmt-resultado {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 0;
+  padding: 14px 18px;
+  border-radius: 14px;
+  background: var(--amber-soft);
+  color: var(--amber-ink);
+  font-family: var(--display);
+  font-weight: 800;
+  font-size: 1.375rem;
+  font-variant-numeric: tabular-nums;
+}
+
+/* La hoja llena: papel blanco también con el tema oscuro */
+.fmt-hoja {
+  margin: 28px 0 40px;
+}
+
+.fmt-hoja img {
+  display: block;
+  width: 100%;
+  max-width: 560px;
+  height: auto;
+  margin-inline: auto;
+  border-radius: 14px;
+  background: #ffffff;
+  box-shadow: 0 0 0 1px var(--rule);
+}
+
+.fmt-hoja figcaption {
+  margin-top: 12px;
+  font-size: 0.9375rem;
+  text-align: center;
+  color: var(--muted);
+}

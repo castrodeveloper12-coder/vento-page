@@ -24,6 +24,7 @@
 - [Bodegas y colmados](https://vueltito.app/bodegas-y-colmados): bodegas de Perú (soles) y Venezuela, colmados de República Dominicana (pesos dominicanos), el fiao anotado
 - [Alternativa gratis a otras apps de ventas y fiados](https://vueltito.app/alternativa-gratis-app-ventas-fiados): qué trae la versión gratis y una comparación con Treinta y Kyte según sus páginas de precios (revisadas el 2 de diciembre de 2026)
 - [Calculadora de precio de venta y ganancia](https://vueltito.app/calculadora-precios-y-ganancia): precio de venta a partir del costo y el porcentaje de ganancia, sobre el costo o sobre la venta, con redondeo a la moneda de cada país; funciona en el navegador, gratis
+- [Formato de cierre de caja diario](https://vueltito.app/formato-cierre-de-caja): archivos de Excel y PDF gratis, sin registro, para sumar lo que debe haber, contar billetes y monedas y ver si la caja cuadra; con los pasos y un ejemplo
 
 ## Más
 
